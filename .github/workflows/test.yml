@@ -13,7 +13,6 @@ jobs:
     strategy:
       matrix:
         include:
-          python-impl: CPython
         - python-version: '3.11'
           python-release: v3.11
           python-impl: CPython
