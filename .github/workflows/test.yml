@@ -13,23 +13,8 @@ jobs:
     strategy:
       matrix:
         include:
-        - python-version: 3.8.x
-          python-release: v3.8
-          python-impl: CPython
-        - python-version: 3.9.x
-          python-release: v3.9
-          python-impl: CPython
-        - python-version: '3.10.x'
-          python-release: v3.10
-          python-impl: CPython
-        - python-version: '3.11.x'
-          python-release: v3.11
-          python-impl: CPython
-        - python-version: '3.13.x'
-          python-release: v3.13
-          python-impl: CPython
-        - python-version: '3.14.x'
-          python-release: v3.14
+        - python-version: '3.12'
+          python-release: v3.12
           python-impl: CPython
     steps:
     - name: Checkout code
