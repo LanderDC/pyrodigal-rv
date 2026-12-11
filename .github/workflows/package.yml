@@ -102,7 +102,7 @@ jobs:
       run: python -m unittest pyrodigal_rv.tests -vv
 
   upload:
-    environment: PyPI
+    environment: pypi
     runs-on: ubuntu-latest
     permissions:
       id-token: write
