@@ -23,7 +23,7 @@ class ViralGeneFinder(pyrodigal.GeneFinder):
         self,
         training_info: typing.Optional[pyrodigal.TrainingInfo] = None,
         *,
-        meta: bool = False,
+        meta: bool = True,
         metagenomic_bins: typing.Optional[pyrodigal.MetagenomicBins] = None,
         closed: bool = False,
         mask: bool = False,
